@@ -1,6 +1,6 @@
 [![Donate](https://img.shields.io/badge/-%E2%99%A5%20Donate-%23ff69b4)](https://hmlendea.go.ro/fund.html) [![Maintainers Wanted](https://img.shields.io/badge/maintainers-wanted-red.svg)](https://github.com/hmlendea/newpost-fyi/issues/257) [![Build Status](https://github.com/hmlendea/newpost-fyi/actions/workflows/node.js.yml/badge.svg)](https://github.com/hmlendea/newpost-fyi/actions/workflows/node.js.yml) [![Latest GitHub release](https://img.shields.io/github/v/release/hmlendea/newpost-fyi)](https://github.com/hmlendea/newpost-fyi/releases/latest)
 
-# Bootstrap_zh
+# ACVNet
 
 Unofficial client for Nvidia's GeForce NOW game streaming service, providing a native Linux desktop experince and some additional features such as Discord rich presence.
 
